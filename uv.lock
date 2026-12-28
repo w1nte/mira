@@ -413,7 +413,7 @@ wheels = [
 
 [[package]]
 name = "insightface"
-version = "2.1"
+version = "2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
@@ -427,9 +427,9 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/11/c7/7064625547238052effa5422b7d3e5512fa921dc0445737096861986e580/insightface-2.1.tar.gz", hash = "sha256:776cbd36b70f5f2ae1a026101cfb80387f0b2280a0dbaf073f8d3ed69f554e01", size = 1105440, upload-time = "2026-10-03T16:52:18.344Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/59/86/e036d2106064ff1981524eba13469bdcdbc8e0188fa9ea36ae052b900bbe/insightface-2.2.tar.gz", hash = "sha256:05f2f9b99f52526a1ac2fda0fe495456d544a88b6f299e354b7a358af20a28f5", size = 1103213, upload-time = "2026-12-15T14:55:08.588Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/66/d4/7c030e73d3064e63fc7927fc9c0cb5b8c52e12a52442317e9d0ad3d7bb37/insightface-2.1-py3-none-any.whl", hash = "sha256:dcd58ee79d99d689572477315f3149353afd65a36dc575f597cbb217a7bde399", size = 1169452, upload-time = "2026-10-03T16:52:15.821Z" },
+    { url = "https://files.pythonhosted.org/packages/67/59/6414a9372178dddd2c1a5b887533af0101470645b91fd64abca5e793b97e/insightface-2.2-py3-none-any.whl", hash = "sha256:bc5244c783d7e928cf4c689aa515b0aa066e60326a8143e5dcbae0b23361c6c7", size = 1169855, upload-time = "2026-12-15T14:55:05.743Z" },
 ]
 
 [[package]]
@@ -1919,7 +1919,7 @@ requires-dist = [
     { name = "fastapi", specifier = ">=0.115" },
     { name = "httpx", specifier = ">=0.27" },
     { name = "imagehash", specifier = ">=4.3" },
-    { name = "insightface", specifier = "==2.1" },
+    { name = "insightface", specifier = "==2.2" },
     { name = "jinja2", specifier = ">=3.1" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "onnxruntime", marker = "extra == 'cpu'", specifier = ">=1.19" },
